@@ -44,6 +44,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0181-employees-earning-more-than-their-managers](https://github.com/samsaxas/Leetcode/tree/main/0181-employees-earning-more-than-their-managers/) | Easy |
+| [1729-find-followers-count](https://github.com/samsaxas/Leetcode/tree/main/1729-find-followers-count/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
