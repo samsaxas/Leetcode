@@ -55,6 +55,7 @@
 | [0178-rank-scores](https://github.com/samsaxas/Leetcode/tree/main/0178-rank-scores/) | Medium |
 | [0180-consecutive-numbers](https://github.com/samsaxas/Leetcode/tree/main/0180-consecutive-numbers/) | Medium |
 | [0181-employees-earning-more-than-their-managers](https://github.com/samsaxas/Leetcode/tree/main/0181-employees-earning-more-than-their-managers/) | Easy |
+| [0182-duplicate-emails](https://github.com/samsaxas/Leetcode/tree/main/0182-duplicate-emails/) | Easy |
 | [1729-find-followers-count](https://github.com/samsaxas/Leetcode/tree/main/1729-find-followers-count/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
